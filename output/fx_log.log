@@ -15,3 +15,20 @@
 2026-04-23 00:34:41 - INFO -   MXN: 0.0% (FALSE)
 2026-04-23 00:34:41 - INFO - FX Rates Fetcher completed
 2026-04-23 00:34:41 - INFO - ==================================================
+2026-04-23 00:44:46 - INFO - ==================================================
+2026-04-23 00:44:46 - INFO - FX Rates Fetcher started
+2026-04-23 00:44:46 - INFO - Base currency: USD
+2026-04-23 00:44:46 - INFO - Target currencies: ['INR', 'AED', 'EUR', 'GBP', 'BRL', 'MXN']
+2026-04-23 00:44:46 - INFO - Fetching rates for 2026-04-23 and 2026-04-22
+2026-04-23 00:44:52 - INFO - Fetched rates for 2026-04-23: ['INR', 'AED', 'EUR', 'GBP', 'BRL', 'MXN']
+2026-04-23 00:44:59 - INFO - Fetched rates for 2026-04-22: ['INR', 'AED', 'EUR', 'GBP', 'BRL', 'MXN']
+2026-04-23 00:44:59 - INFO - CSV saved to output/fx_rates.csv
+2026-04-23 00:44:59 - INFO - Results:
+2026-04-23 00:44:59 - INFO -   INR: 0.0% (FALSE)
+2026-04-23 00:44:59 - INFO -   AED: 0.0% (FALSE)
+2026-04-23 00:44:59 - INFO -   EUR: 0.0% (FALSE)
+2026-04-23 00:44:59 - INFO -   GBP: 0.0% (FALSE)
+2026-04-23 00:44:59 - INFO -   BRL: 0.0% (FALSE)
+2026-04-23 00:44:59 - INFO -   MXN: 0.0% (FALSE)
+2026-04-23 00:44:59 - INFO - FX Rates Fetcher completed
+2026-04-23 00:44:59 - INFO - ==================================================
