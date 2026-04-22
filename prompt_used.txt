@@ -1,0 +1,37 @@
+(A) You are a senior data engineer.
+Write production-quality SQL queries for the Northwind database.
+Requirements:
+- Use clear JOINs with proper aliases
+- Include inline comments explaining logic
+- Use best practices for readability
+Tasks:
+1. Calculate total revenue by product category
+   - Revenue = UnitPrice * Quantity * (1 - Discount)
+   - Sort descending
+2. Get top 10 customers by total order value
+   - Include CustomerID, CompanyName
+   - Include most recent order date
+3. Find all delayed orders
+   - Where shipped date is more than 7 days after order date
+   - Add a column: delay_flag = 'Delayed'
+4. Create a stored procedure for revenue by category
+Make sure queries are compatible with SQL Server. 
+
+(B) Proceed with generating the SQL queries, but follow these strict requirements:
+1. Use exact SQL Server Northwind schema:
+   - [Order Details] (with space, use brackets)
+   - Orders, Customers, Products, Categories
+2. Do NOT assume renamed tables like OrderDetails
+3. Keep solutions simple and aligned with assignment:
+   - No unnecessary parameters in stored procedures
+   - No overengineering
+4. Use SQL Server syntax:
+   - TOP 10 instead of LIMIT
+   - DATEDIFF(DAY, ...)
+5. Add clear inline comments explaining logic
+6. Output should be a single .sql file containing:
+   - USE Northwind;
+   - All queries
+   - Stored procedure
+7. Ensure queries are directly executable in SSMS without modification
+Now generate the final SQL.
