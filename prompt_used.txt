@@ -35,3 +35,53 @@ Make sure queries are compatible with SQL Server.
    - Stored procedure
 7. Ensure queries are directly executable in SSMS without modification
 Now generate the final SQL.
+
+(C) Act as a senior Python automation engineer.
+
+Write a clean, production-style Python script with the following:
+
+Features:
+- Fetch exchange rates from a free API (exchangerate.host or frankfurter.app)
+- Fetch today's and yesterday's rates
+- Filter currencies: INR, AED, USD, EUR, GBP, BRL, MXN
+- Calculate percentage change:
+    ((today - yesterday) / yesterday) * 100
+
+Output:
+- Save a CSV file with:
+  currency, today_rate, yesterday_rate, percent_change, significant_flag
+
+- significant_flag = TRUE if change > 0.5%
+
+Logging:
+- Log timestamp
+- currencies fetched
+- errors (if any)
+- Save logs to fx_log.log
+
+Code requirements:
+- Use functions (modular design)
+- Handle API failures
+- Clean formatting
+- No unnecessary complexity
+
+Optional:
+- Add main() function
+
+(D) Write a professional README.md for a data engineering mini project.
+
+Project includes:
+- SQL analysis on Northwind database
+- Python automation script for exchange rate reporting
+
+Include:
+- Overview
+- Features
+- Folder structure
+- Setup instructions
+- How to run SQL queries
+- How to run Python script
+- Sample output explanation
+- Design decisions
+
+Tone: professional, concise, clear
