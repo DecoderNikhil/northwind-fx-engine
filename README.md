@@ -21,17 +21,20 @@ This project simulates a real-world data pipeline involving data extraction, tra
 ## Folder Structure
 
 ```
-Revenue & FX Insight Engine/
+northwind-fx-engine/
 ├── README.md                  # This file
 ├── requirements.txt          # Python dependencies
 ├── sql/
 │   └── northwind_queries.sql # SQL analysis queries
 ├── scripts/
-│   └── fx_rates.py         # FX rate automation script
+│   ├── fx_rates.py          # FX rate automation script
+│   ├── schedule_task.bat    # Task Scheduler setup (Windows)
+│   └── schedule_task.ps1   # PowerShell scheduler setup
+├── run_fx_rates.bat         # Wrapper for Task Scheduler
 ├── output/
 │   ├── fx_rates.csv        # Generated CSV report
 │   └── fx_log.log         # Execution logs
-└── .venv/                  # Python virtual environment
+└── .venv/                   # Python virtual environment
 ```
 
 ## Setup Instructions
@@ -39,8 +42,8 @@ Revenue & FX Insight Engine/
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd "Revenue & FX Insight Engine"
+git clone https://github.com/DecoderNikhil/northwind-fx-engine.git
+cd northwind-fx-engine
 ```
 
 ### 2. Set Up Python Environment
